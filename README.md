@@ -1,7 +1,7 @@
 ## `(_ _) z z Z`
 [`[ x^2-1.4y|x|+y^2<3 ]`](https://www.desmos.com/calculator/bvqvjqpqtx)
 <br>
-[`[ vex u ]`](https://210robotics.com/programs/vex-u)
+[`[ .+ ]`](https://st4rstrxckk.github.io/about/)
 
 <br>
 <br>
